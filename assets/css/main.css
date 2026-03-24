@@ -1,0 +1,97 @@
+/* =======================================================
+   SIGLAB - ESTILOS GLOBALES (main.css)
+   ======================================================= */
+:root {
+    --color-principal: #5e2e3a; 
+    --color-fondo: #f4f7fe; 
+    --color-texto-base: #2b3674;
+    --color-texto-muted: #64748b;
+    --radio-borde-card: 24px; 
+    --radio-borde-input: 14px;
+    --sombra-suave: 0 10px 40px rgba(0,0,0,0.03);
+    --sombra-hover: 0 15px 50px rgba(0,0,0,0.08);
+    --transicion-suave: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+/* --- Navegación --- */
+.navbar-custom { 
+    background-color: var(--color-principal); 
+    border-radius: 20px; 
+    margin-top: 15px;
+    padding: 10px 25px;
+    box-shadow: 0 10px 30px rgba(94, 46, 58, 0.15); 
+    border: none;
+}
+.navbar-custom .navbar-brand { font-weight: 800; font-size: 1.5rem; color: white; letter-spacing: -1px; }
+.navbar-custom .nav-link { color: rgba(255,255,255,0.9); font-weight: 600; padding-left: 15px; padding-right: 15px; }
+.navbar-custom .nav-link:hover { color: white; transform: translateY(-2px); transition: var(--transicion-suave); }
+
+.btn-logout { background-color: rgba(255,255,255,0.1); color: #ff9999 !important; border-radius: 12px; padding: 8px 18px !important; }
+.btn-logout:hover { background-color: rgba(255,255,255,0.2) !important; color: white !important; }
+
+/* --- Tarjetas (Cards) Efecto Vidrio --- */
+.card { 
+    border: none !important; 
+    border-radius: var(--radio-borde-card) !important; 
+    box-shadow: var(--sombra-suave) !important; 
+    transition: var(--transicion-suave);
+    background-color: rgba(255, 255, 255, 0.95); 
+}
+.card:hover { box-shadow: var(--sombra-hover) !important; transform: translateY(-5px); }
+.card-header { background-color: transparent !important; border-bottom: 1px dashed #e2e8f0; padding: 1.5rem 1.5rem 1rem 1.5rem; font-weight: 700; color: var(--color-principal); }
+.card-body { padding: 1.5rem; }
+
+/* --- Formularios y Botones --- */
+.form-control, .form-select { border-radius: var(--radio-borde-input) !important; border: 1.5px solid #e2e8f0 !important; padding: 0.7rem 1.2rem !important; background-color: #f8fafc !important; font-weight: 500; color: #475569; transition: all 0.2s ease; }
+.form-control:focus, .form-select:focus { background-color: #ffffff !important; border-color: var(--color-principal) !important; box-shadow: 0 0 0 4px rgba(94, 46, 58, 0.1) !important; }
+.form-label { font-weight: 700; color: var(--color-texto-muted); font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.btn { border-radius: var(--radio-borde-input) !important; font-weight: 700 !important; padding: 0.7rem 1.8rem !important; letter-spacing: 0.3px; transition: var(--transicion-suave) !important; text-transform: uppercase; font-size: 0.85rem; }
+.btn-primary { background-color: #0d6efd; border: none; }
+.btn-primary:hover { background-color: #0b5ed7; box-shadow: 0 8px 25px rgba(13, 110, 253, 0.3); transform: translateY(-2px); }
+.btn-custom { background-color: var(--color-principal); color: white; border: none; }
+.btn-custom:hover { background-color: #4a242e; color: white; box-shadow: 0 8px 25px rgba(94, 46, 58, 0.3); transform: translateY(-2px); }
+
+/* --- Tablas y Badges --- */
+.table-responsive { border-radius: var(--radio-borde-card); }
+.table { --bs-table-bg: transparent; margin-bottom: 0; }
+.table th { border-bottom: 2px dashed #e2e8f0 !important; color: var(--color-texto-muted) !important; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; font-weight: 700; padding: 1rem 0.75rem !important; background-color: #f8fafc; }
+.table td { border-bottom: 1px solid #f1f5f9 !important; padding: 1.25rem 0.75rem !important; color: #334155; font-weight: 500; }
+.table-hover tbody tr:hover { background-color: #fcfdfe; }
+
+.badge { padding: 0.6em 1em; border-radius: 10px; font-weight: 700; letter-spacing: 0.5px; font-size: 0.75rem; }
+.bg-primary { background-color: rgba(13, 110, 253, 0.1) !important; color: #0d6efd !important; }
+.bg-success { background-color: rgba(25, 135, 84, 0.1) !important; color: #198754 !important; }
+.bg-warning { background-color: rgba(255, 193, 7, 0.15) !important; color: #856404 !important; }
+.bg-danger { background-color: rgba(220, 53, 69, 0.1) !important; color: #dc3545 !important; }
+
+/* --- Pestañas (Tabs) Personalizadas para resaltar en fondos oscuros --- */
+.nav-tabs-custom {
+    border-bottom: 2px solid #198754 !important; /* Línea base verde */
+}
+.nav-tabs-custom .nav-link {
+    color: #ffffff !important;
+    background-color: rgba(0, 0, 0, 0.6) !important; /* Fondo oscuro tipo espejo */
+    border: none !important;
+    border-radius: 12px 12px 0 0;
+    margin-right: 5px;
+    transition: all 0.3s ease;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+.nav-tabs-custom .nav-link:hover {
+    background-color: rgba(25, 135, 84, 0.8) !important; /* Se pone verde al pasar el mouse */
+    color: white !important;
+}
+.nav-tabs-custom .nav-link.active {
+    background-color: #ffffff !important;
+    color: #198754 !important; /* Letras verdes al darle clic */
+    font-weight: 800;
+    text-shadow: none;
+    border-top: 4px solid #198754 !important; /* Borde superior verde */
+}
